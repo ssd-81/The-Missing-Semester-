@@ -39,3 +39,14 @@ grep pattern filename // prints all the lines which contain this pattern
 head -n1 file.name // prints the first line of a file 
 tail -n1 file.name // prints the last line of  a file
 ```
+
+```
+awk '{print $1}' filename // this defaults to split rows using space and only prints the first one from each line
+```
+
+## pipe (|)
+bash allows some pretty interesting design to use output of one command to be used input to another. 
+
+```
+ps aux | grep 'vlc*' // lists down all processes which start with vlc
+```
